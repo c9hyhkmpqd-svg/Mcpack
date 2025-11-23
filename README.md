@@ -1,0 +1,2 @@
+# Mcpack
+Minecraft texture pack
